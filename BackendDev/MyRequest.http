@@ -1,0 +1,20 @@
+GET http://localhost:5127/todos/
+
+###
+POST http://localhost:5127/todos/
+content-Type: application/json
+
+{
+    "id": 4,
+    "name":"this all aboute programming",
+    "dueDate": "2025-11-02",
+    "isCompleted": false
+}
+###
+GET http://localhost:5127/todos/2
+
+###
+DELETE http://localhost:5127/todos/2
+
+###
+GET http://localhost:5127/tasks/1
